@@ -20,3 +20,7 @@ The profile page is at [github.com/ModdySwag](https://github.com/ModdySwag), and
 at [moddys.net](https://www.moddys.net).
 
 Cheers Moddy !
+
+---
+
+**More from Moddy:** [the whole portfolio — every project and page in one place →](https://moddys.net/portfolio/)
